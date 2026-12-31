@@ -4,6 +4,8 @@
 
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175.
 
+<img src="images/funcionamento-e175.gif" width="100%" alt="E-175 girando com túnel de vento sincronizado" />
+
 <img src="images/linkedin-vista-externa-frontal.png" width="100%" alt="Projeto E-175 — linkedin-vista-externa-frontal" />
 
 <img src="images/linkedin-vista-externa-inferior.png" width="100%" alt="Projeto E-175 — linkedin-vista-externa-inferior" />
