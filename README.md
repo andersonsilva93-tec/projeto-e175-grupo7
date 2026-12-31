@@ -36,21 +36,31 @@ A estrutura do projeto, a aeronave e os códigos dos simuladores foram desenvolv
 
 [▶️ Assistir ao vídeo 1 completo](videos/video-e175-1-web.mp4)
 
+*Vista externa da aeronave girando, com troca de estilo visual e ângulos de referência; observe fuselagem, asas e motores.*
+
 [![Vídeo 2 do Projeto E-175](videos/preview-e175-2.gif)](videos/video-e175-2-web.mp4)
 
 [▶️ Assistir ao vídeo 2 completo](videos/video-e175-2-web.mp4)
+
+*Cockpit interativo ao lado do modelo externo: a aeronave sai da pista e voa entre nuvens enquanto as superfícies de controle são acionadas.*
 
 [![Vídeo 3 do Projeto E-175](videos/preview-e175-3.gif)](videos/video-e175-3-web.mp4)
 
 [▶️ Assistir ao vídeo 3 completo](videos/video-e175-3-web.mp4)
 
+*Estrutura interna em wireframe por etapas, da estrutura das asas aos tanques e combustível, revelando a construção da aeronave.*
+
 [![Vídeo 4 do Projeto E-175](videos/preview-e175-4.gif)](videos/video-e175-4-web.mp4)
 
 [▶️ Assistir ao vídeo 4 completo](videos/video-e175-4-web.mp4)
 
+*Vista externa com superfícies de controle e buscador global de alternativas viáveis e certificáveis para o E-175.*
+
 [![Vídeo 5 do Projeto E-175](videos/preview-e175-5.gif)](videos/video-e175-5-web.mp4)
 
 [▶️ Assistir ao vídeo 5 completo](videos/video-e175-5-web.mp4)
+
+*Vista externa ligada aos estudos do simulador e mapa do Brasil para consulta de rotas e economia de combustível por empresa e ano.*
 
 ## 🧰 Stack
 
