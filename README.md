@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✈️ Projeto E-175 — Grupo 7
+# ✈️ Projeto E-175 — Grupo 7 | Líder de Projeto: Anderson Eduardo da Silva
 
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175.
 
