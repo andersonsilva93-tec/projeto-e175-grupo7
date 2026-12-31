@@ -30,11 +30,25 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 
 ## 🎥 Vídeos do projeto
 
-- [Vídeo 1 do Projeto E-175](videos/video-e175-1-web.mp4)
-- [Vídeo 2 do Projeto E-175](videos/video-e175-2-web.mp4)
-- [Vídeo 3 do Projeto E-175](videos/video-e175-3-web.mp4)
-- [Vídeo 4 do Projeto E-175](videos/video-e175-4-web.mp4)
-- [Vídeo 5 do Projeto E-175](videos/video-e175-5-web.mp4)
+[![Vídeo 1 do Projeto E-175](videos/preview-e175-1.gif)](videos/video-e175-1-web.mp4)
+
+[▶️ Assistir ao vídeo 1 completo](videos/video-e175-1-web.mp4)
+
+[![Vídeo 2 do Projeto E-175](videos/preview-e175-2.gif)](videos/video-e175-2-web.mp4)
+
+[▶️ Assistir ao vídeo 2 completo](videos/video-e175-2-web.mp4)
+
+[![Vídeo 3 do Projeto E-175](videos/preview-e175-3.gif)](videos/video-e175-3-web.mp4)
+
+[▶️ Assistir ao vídeo 3 completo](videos/video-e175-3-web.mp4)
+
+[![Vídeo 4 do Projeto E-175](videos/preview-e175-4.gif)](videos/video-e175-4-web.mp4)
+
+[▶️ Assistir ao vídeo 4 completo](videos/video-e175-4-web.mp4)
+
+[![Vídeo 5 do Projeto E-175](videos/preview-e175-5.gif)](videos/video-e175-5-web.mp4)
+
+[▶️ Assistir ao vídeo 5 completo](videos/video-e175-5-web.mp4)
 
 ## 🧰 Stack
 
