@@ -45,3 +45,9 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 **Anderson Eduardo da Silva** · [GitHub](https://github.com/andersonsilva93-tec) · [LinkedIn](https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/)
 
 </div>
+
+---
+
+## 📄 Licença
+
+Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
