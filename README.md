@@ -28,6 +28,14 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 
 <img src="images/painel-anac.png" width="100%" alt="Projeto E-175 — painel-anac" />
 
+## 🎥 Vídeos do projeto
+
+- [Vídeo 1 do Projeto E-175](videos/video-e175-1-web.mp4)
+- [Vídeo 2 do Projeto E-175](videos/video-e175-2-web.mp4)
+- [Vídeo 3 do Projeto E-175](videos/video-e175-3-web.mp4)
+- [Vídeo 4 do Projeto E-175](videos/video-e175-4-web.mp4)
+- [Vídeo 5 do Projeto E-175](videos/video-e175-5-web.mp4)
+
 **Anderson Eduardo da Silva** · [GitHub](https://github.com/andersonsilva93-tec) · [LinkedIn](https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/)
 
 </div>
