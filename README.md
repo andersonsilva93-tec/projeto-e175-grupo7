@@ -36,6 +36,12 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 - [Vídeo 4 do Projeto E-175](videos/video-e175-4-web.mp4)
 - [Vídeo 5 do Projeto E-175](videos/video-e175-5-web.mp4)
 
+## 🧰 Stack
+
+**Stack:** Aerodinâmica e CFD · modelo 3D · digital twin · inteligência regulatória · protótipo em escala
+
+---
+
 **Anderson Eduardo da Silva** · [GitHub](https://github.com/andersonsilva93-tec) · [LinkedIn](https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/)
 
 </div>
