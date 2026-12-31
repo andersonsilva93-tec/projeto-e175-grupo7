@@ -4,6 +4,8 @@
 
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175.
 
+A estrutura do projeto, a aeronave e os códigos dos simuladores foram desenvolvidos por **Anderson Eduardo da Silva**, líder de projeto, aplicados a estudos públicos e validados de instituições de prestígio. Dentro de cada estudo aplicado ao simulador consta a fonte do estudo, adaptado à aeronave desenvolvida por Anderson.
+
 <img src="images/funcionamento-e175.gif" width="100%" alt="E-175 girando com túnel de vento sincronizado" />
 
 <img src="images/linkedin-vista-externa-frontal.png" width="100%" alt="Projeto E-175 — linkedin-vista-externa-frontal" />
@@ -64,4 +66,4 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 
 ## 📄 Licença
 
-Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
+Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição e autorização do autor, inclusive para uso comercial. Reprodução sem atribuição ou sem autorização do autor configura plágio e violação de direitos autorais, nos termos da Lei nº 9.610/1998.
